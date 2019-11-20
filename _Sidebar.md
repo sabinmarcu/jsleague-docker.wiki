@@ -1,10 +1,20 @@
 
-  # Links 
+# Links 
 
-  [Slides](https://sabinmarcu.github.io/jsleague-docker)
+[Presentation](https://sabinmarcu.github.io/jsleague-docker)
 
-  [Repo](https://github.com/sabinmarcu/jsleague-docker)
+[Repo](https://github.com/sabinmarcu/jsleague-docker)
 
-  # Exercises
+# Slides
 
-  - [Dockerfile Exercises](3.dockerfile.xercise)
+- [Intro](0.intro)
+
+- [Overview](1.overview)
+
+- [Introduction](2.introduction)
+
+- [Dockerfile](3.dockerfile)
+
+# Exercises
+
+- [Dockerfile Exercises](3.dockerfile.xercise)
