@@ -5,6 +5,8 @@
 
 [Repo](https://github.com/sabinmarcu/jsleague-docker)
 
+[Home](/)
+
 # Slides
 
 - [Intro](0.intro)
