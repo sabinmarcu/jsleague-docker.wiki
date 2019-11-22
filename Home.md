@@ -22,7 +22,7 @@ Here are the slides:
 
 - [Docker - Build](3.docker.2.build)
 
-- [Exec](3.docker.3.exec)
+- [Docker - Exec, Ps and Kill](3.docker.3.exec)
 
 - [Dockerfile](4.dockerfile)
 
@@ -36,7 +36,7 @@ Without further ado, here is the list:
 
 - [Docker - Build - Exercises](3.docker.2.build.xercise)
 
-- [Xercise](3.docker.3.exec.xercise)
+- [Docker - Exec, Ps and Kill - Exercises](3.docker.3.exec.xercise)
 
 - [Dockerfile Exercises](4.dockerfile.xercise)
 
