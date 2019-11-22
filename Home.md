@@ -16,9 +16,9 @@ Here are the slides:
 
 - [Crashcourse](3.crashcourse)
 
-- [0](3.docker.0)
+- [Docker](3.docker.0)
 
-- [Run](3.docker.1.run)
+- [Docker - Run](3.docker.1.run)
 
 - [Build](3.docker.2.build)
 
@@ -32,9 +32,9 @@ We'll go through them one step as a time.
 
 Without further ado, here is the list:
 
-- [Xercise](3.docker.1.run.xercise)
+- [Docker - Run - Exercises](3.docker.1.run.xercise)
 
-- [Xercise](3.docker.2.build.xercise)
+- [Docker - Build - Exercises](3.docker.2.build.xercise)
 
 - [Xercise](3.docker.3.exec.xercise)
 
