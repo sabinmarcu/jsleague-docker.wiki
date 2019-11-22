@@ -11,7 +11,7 @@
 
 <summary>
 
-<h1>Slides</h1>
+<h1 style='display: inline-block'>Slides</h1>
 
 </Summary>
 
