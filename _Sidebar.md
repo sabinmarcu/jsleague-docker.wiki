@@ -9,7 +9,11 @@
 
 <details>
 
-<summary>Slides</Summary>
+<summary>
+
+<h1>Slides</h1>
+
+</Summary>
 
 [Intro](0.intro)
 
