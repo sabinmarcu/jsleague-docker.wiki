@@ -9,30 +9,30 @@
 
 # Slides
 
-- [Intro](0.intro)
+[Intro](0.intro)
 
-- [Overview](1.overview)
+[Overview](1.overview)
 
-- [Introduction](2.introduction)
+[Introduction](2.introduction)
 
-- [Crashcourse](3.crashcourse)
+[Crashcourse](3.crashcourse)
 
-- [Docker](3.docker.0)
+[Docker](3.docker.0)
 
-- [Docker - Run](3.docker.1.run)
+[Docker - Run](3.docker.1.run)
 
-- [Docker - Build](3.docker.2.build)
+[Docker - Build](3.docker.2.build)
 
-- [Docker - Exec, Ps and Kill](3.docker.3.exec)
+[Docker - Exec, Ps and Kill](3.docker.3.exec)
 
-- [Dockerfile](4.dockerfile)
+[Dockerfile](4.dockerfile)
 
 # Exercises
 
-- [Docker - Run - Exercises](3.docker.1.run.xercise)
+[Docker - Run - Exercises](3.docker.1.run.xercise)
 
-- [Docker - Build - Exercises](3.docker.2.build.xercise)
+[Docker - Build - Exercises](3.docker.2.build.xercise)
 
-- [Docker - Exec, Ps and Kill - Exercises](3.docker.3.exec.xercise)
+[Docker - Exec, Ps and Kill - Exercises](3.docker.3.exec.xercise)
 
-- [Dockerfile Exercises](4.dockerfile.xercise)
+[Dockerfile Exercises](4.dockerfile.xercise)
