@@ -6,7 +6,7 @@
 
 <summary>
 
-<h1>Links</h1>
+<h1 style="display: inline-block">Links</h1>
 
 </summary>
 
