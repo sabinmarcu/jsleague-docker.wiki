@@ -7,7 +7,9 @@
 
 [Repo](https://github.com/sabinmarcu/jsleague-docker)
 
-# Slides
+<details>
+
+<summary>Slides</Summary>
 
 [Intro](0.intro)
 
@@ -26,6 +28,8 @@
 [Docker - Exec, Ps and Kill](3.docker.3.exec)
 
 [Dockerfile](4.dockerfile)
+
+</details>
 
 # Exercises
 
