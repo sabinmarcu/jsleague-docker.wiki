@@ -11,7 +11,7 @@
 
 <summary>
 
-<h1 style='display: inline-block'>Slides</h1>
+<h1>Slides</h1>
 
 </Summary>
 
@@ -35,7 +35,13 @@
 
 </details>
 
-# Exercises
+<details>
+
+<summary>
+
+<h1>Exercises</h1>
+
+</summary>
 
 [Docker - Run - Exercises](3.docker.1.run.xercise)
 
@@ -44,3 +50,5 @@
 [Docker - Exec, Ps and Kill - Exercises](3.docker.3.exec.xercise)
 
 [Dockerfile Exercises](4.dockerfile.xercise)
+
+</details>
