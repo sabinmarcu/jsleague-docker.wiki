@@ -21,7 +21,7 @@
 
 - [Docker - Run](3.docker.1.run)
 
-- [Build](3.docker.2.build)
+- [Docker - Build](3.docker.2.build)
 
 - [Exec](3.docker.3.exec)
 
