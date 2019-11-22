@@ -14,7 +14,17 @@ Here are the slides:
 
 - [Introduction](2.introduction)
 
-- [Dockerfile](3.dockerfile)
+- [Crashcourse](3.crashcourse)
+
+- [0](3.docker.0)
+
+- [Run](3.docker.1.run)
+
+- [Build](3.docker.2.build)
+
+- [Exec](3.docker.3.exec)
+
+- [Dockerfile](4.dockerfile)
 
 ## Exercises
 
@@ -22,5 +32,11 @@ We'll go through them one step as a time.
 
 Without further ado, here is the list:
 
-- [Dockerfile Exercises](3.dockerfile.xercise)
+- [Xercise](3.docker.1.run.xercise)
+
+- [Xercise](3.docker.2.build.xercise)
+
+- [Xercise](3.docker.3.exec.xercise)
+
+- [Dockerfile Exercises](4.dockerfile.xercise)
 
