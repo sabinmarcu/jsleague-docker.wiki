@@ -6,7 +6,9 @@
 The slides have been skimmed down from the presentation format. Things might not be the same.
 However, they should be close enough.
 
-Here are the slides: 
+<details>
+
+<summary>Here are the slides: </summary>
 
 [Intro](0.intro)
 
@@ -26,11 +28,17 @@ Here are the slides:
 
 [Dockerfile](4.dockerfile)
 
+</details>
+
 ## Exercises
 
 We'll go through them one step as a time. 
 
-Without further ado, here is the list:
+Without further ado, 
+
+<details>
+
+<summary>here is the list:</summary>
 
 [Docker - Run - Exercises](3.docker.1.run.xercise)
 
@@ -39,4 +47,6 @@ Without further ado, here is the list:
 [Docker - Exec, Ps and Kill - Exercises](3.docker.3.exec.xercise)
 
 [Dockerfile Exercises](4.dockerfile.xercise)
+
+</details>
 
